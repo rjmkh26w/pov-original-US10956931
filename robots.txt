@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pov-original-us10956931.vercel.app/sitemap.xml
